@@ -1,0 +1,22 @@
+{
+  "name": "@ai-os/agents",
+  "version": "0.1.0",
+  "private": true,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "dependencies": {
+    "@ai-os/shared": "*",
+    "@langchain/core": "^0.3.42",
+    "@langchain/groq": "^0.2.0",
+    "@langchain/openai": "^0.5.5",
+    "@langchain/langgraph": "^0.2.57",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.3"
+  }
+}

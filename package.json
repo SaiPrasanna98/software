@@ -1,0 +1,30 @@
+{
+  "name": "ai-software-company-os",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Multi-agent AI platform simulating a software company",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev -w @ai-os/api\" \"npm run dev -w @ai-os/web\"",
+    "dev:api": "npm run dev -w @ai-os/api",
+    "dev:web": "npm run dev -w @ai-os/web",
+    "dev:worker": "npm run dev -w @ai-os/workflow",
+    "build": "npm run build -w @ai-os/shared && npm run build -w @ai-os/agents && npm run build -w @ai-os/workflow && npm run build -w @ai-os/api && npm run build -w @ai-os/web",
+    "lint": "npm run lint --workspaces --if-present",
+    "docker:up": "docker compose -f infra/docker-compose.yml up -d",
+    "docker:down": "docker compose -f infra/docker-compose.yml down"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "20": "^3.1.9"
+  }
+}
